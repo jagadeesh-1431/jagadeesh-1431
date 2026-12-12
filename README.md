@@ -97,6 +97,7 @@ I build applied machine learning and full-stack systems — computer vision, MLO
 
 | 🎖️ Certification | 🏛️ Issuer |
 | --- | --- |
+| Oracle Cloud Infrastructure Certified AI Foundations Associate | **Oracle** |
 | Oracle AI Database Certified Foundations Associate | **Oracle** |
 | AI–Machine Learning Engineer | **Reliance Foundation & Skill India** |
 | Machine Learning with Python | **IBM Developer Skills Network** |
