@@ -1,234 +1,132 @@
-# <div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey+there!+I'm+Jagadeesh+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
-
-</div>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=860&lines=AI+%26+ML+Developer+%F0%9F%A4%96;Software+Developer+%7C+AI%2FML+Enthusiast+%F0%9F%9A%80;DSA+Practitioner+%7C+Problem+Solver+%F0%9F%A7%A0;B.Tech+AI%26ML+%40+Lovely+Professional+University+%E2%9A%A1)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Buri%20Jagadeesh&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%2FML%20%7C%20Computer%20Vision%20%7C%20Full-Stack%20Development&descAlignY=58&descSize=18" width="100%"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(AI+%26+ML)+%40+LPU;Building+Computer+Vision+Systems;MLOps+%26+Full-Stack+Developer;Open+to+Internship+Opportunities" alt="Typing SVG" /></a>
+
+<p>
+  <a href="https://www.linkedin.com/in/jagadeesh199/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:burijagadeeshburi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=jagadeesh-1431&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+</p>
 
 </div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Core_CS_Fundamentals-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Passion-Problem_Solving-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Domain-AI%2FML_Systems-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Exploring-Full_Stack_Basics-orange?style=for-the-badge" />
-</p>
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" alt="Fire" width="40" /> About Me
+## 🔥 About Me
 
-I'm **Buri Jagadeesh**, a B.Tech 2nd Year student specializing in **Artificial Intelligence & Machine Learning** at **Lovely Professional University**. My core focus lies in **Data Structures & Algorithms**, **Core Computer Science subjects** (OS, DBMS, Networking), and **AI/ML concepts**. I'm passionate about designing efficient, scalable systems and solving real-world problems through clean, well-reasoned code. I believe in continuous learning — every project, problem, and concept adds a new layer to my technical toolkit.
+I'm **Buri Jagadeesh**, a **B.Tech CSE (AI & ML)** student at **Lovely Professional University** (Expected 2028), actively seeking **internship opportunities**.
+
+I build applied machine learning and full-stack systems — computer vision, MLOps tooling, and C++ backends. I care about **evaluated models, clean APIs, and automated tests**, not just demos.
 
 ```
 ╔══════════════════════════════════════════════════════════════════╗
-║  🎓  B.Tech AI & ML — Lovely Professional University (2nd Year)  ║
-║  🧠  DSA + Core CS + AI/ML Systems                               ║
-║  🔥  Building Efficient, Scalable, Real-World Solutions          ║
-║  🚀  Always Learning. Always Building.                           ║
+║  🎓  B.Tech CSE (AI & ML) — Lovely Professional University        ║
+║  🧠  Computer Vision + MLOps + Full-Stack Systems                 ║
+║  🔥  Building Efficient, Scalable, Real-World Solutions           ║
+║  🚀  Open to Internship Opportunities                            ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
 ---
 
-## 🧠 Core Computer Science
+## 🚀 Featured Projects
 
-- **Data Structures & Algorithms** → Arrays, Linked Lists, Trees, Recursion, Problem Solving
-- **Object-Oriented Programming** → Abstraction, Encapsulation, Modularity, Design Principles
-- **Operating Systems** → Process Management, Scheduling, Memory Concepts
-- **DBMS** → SQL, Normalization, Relational Queries, Schema Design
-- **Computer Networks** → Networking Basics, Protocols, OSI Model
+### 🪖 [Helmet Violation and Triple-Riding Detection](https://github.com/jagadeesh-1431/helmet-violation-detection)
+> YOLOv8 + OpenCV system detecting number plates, riders with/without helmets, and triple riding in traffic video. FastAPI application with validated uploads, background processing, annotated video, detection summaries, a **human-review workflow kept separate from model predictions**, and CSV export.
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="38"> Tech Stack
+### 🧪 [ModelTrail — ML Experimentation & MLOps Platform](https://github.com/jagadeesh-1431/ModelTrail)
+> Modular platform for tabular ML experiments: CSV/Parquet ingestion, Pandas-based data profiling, data-quality checks, and target-leakage warnings, with automated API tests.
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="30"> Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" />
-  </a>
-</p>
+### 🚆 [RailGo — Railway Reservation System](https://github.com/jagadeesh-1431/RailwayReservation)
+> Full-stack railway reservation web application with a **C++17 Crow backend** serving the frontend, REST APIs for train search, booking, cancellation, and login, and an OOP domain model — abstract `Person`, `Passenger`/`User` inheritance, `Booking` composition — with JSON persistence.
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="30"> Web
+![C++](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-  </a>
-</p>
+### 🎓 [Student Performance Prediction](https://github.com/jagadeesh-1431/Student-Performance-Predictor)
+> ML pipeline predicting student mathematics scores using preprocessing, one-hot encoding, StandardScaler, PCA, and Linear Regression — **R² 0.87 · RMSE 5.36 · MAE 4.21** — served through a Flask web application.
 
-### <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="30"> Tools & Workflow
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-  </a>
-</p>
-
-### Core Subjects & AI/ML
-
-<p align="center">
-  <img src="https://img.shields.io/badge/DBMS-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Operating_Systems-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Computer_Networks-FF6F00?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ML_Fundamentals-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI_Concepts-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-</p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> Projects
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Programming Languages**
 
-### 🔹 TLB Performance Analyzer
-Simulates memory address translation behavior and analyzes **Translation Lookaside Buffer (TLB)** performance metrics — hit rate, miss rate, and access time across varying workloads.
+<img src="https://skillicons.dev/icons?i=python,cpp,java,c" alt="Languages"/>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-</p>
+**Web & APIs**
 
-</td>
-<td width="50%" valign="top">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,fastapi,flask" alt="Web"/>
 
-### 🔹 AI History Chatbot
-A conversational AI system that answers user queries with **historical insights and context**. Integrates an LLM API to power natural-language Q&A on historical topics.
+**Tools, Databases & Workflow**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLM_API-412991?style=flat-square&logo=openai&logoColor=white"/>
-</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔹 Luna 25 Mission Website
-An informational web platform showcasing the **Luna 25 space mission** — objectives, timeline, technical specs, and outcomes — in a clean, structured layout.
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-### 💡 More Coming Soon...
-Currently building new projects at the intersection of **AI, Systems, and Web**. Stay tuned!
-
-<p>
-  <img src="https://img.shields.io/badge/Status-In_Progress-yellow?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,sqlite" alt="Tools"/>
 
 </div>
+
+- **Machine Learning:** Scikit-learn, Pandas, NumPy, Linear Regression, PCA, feature engineering, model evaluation
+- **Computer Vision:** YOLOv8, OpenCV, object detection
+- **Core CS:** Data Structures and Algorithms, OOP, DBMS, Operating Systems
 
 ---
 
 ## 🏅 Certifications
 
-<div align="center">
-
 | 🎖️ Certification | 🏛️ Issuer |
-|:---|:---|
-| Artificial Intelligence — 28-Day Intensive Program | **IIT Guwahati + 1Stop** |
-| Linux Commands & Shell Scripting | **SkillEra** |
+| --- | --- |
+| Oracle AI Database Certified Foundations Associate | **Oracle** |
+| AI–Machine Learning Engineer | **Reliance Foundation & Skill India** |
+| Machine Learning with Python | **IBM Developer Skills Network** |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=jagadeesh-1431&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jagadeesh-1431&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+
+<img src="https://streak-stats.demolab.com/?user=jagadeesh-1431&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jagadeesh-1431&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%"/>
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> GitHub Stats
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jagadeesh-1431&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=jagadeesh-1431&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jagadeesh-1431&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=jagadeesh-1431&theme=tokyo-night&hide_border=true&area=true" />
-</div>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/216120974-24a76b31-7f39-41f1-a38f-b3c1377cc612.png" width="35"> Currently Working On
+## 🤝 Let's Connect
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="50"><br>
-<b>Python Mastery</b><br>
-<sub>Sharpening problem-solving skills with consistent daily practice</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="50"><br>
-<b>Advanced AI/ML</b><br>
-<sub>Deepening understanding of ML algorithms & AI concepts</sub>
-</td>
-<td align="center" width="33%">
-<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="50"><br>
-<b>Real-World Projects</b><br>
-<sub>Building projects that bridge theory and practice</sub>
-</td>
-</tr>
-</table>
+<a href="https://www.linkedin.com/in/jagadeesh199/"><img src="https://img.shields.io/badge/LinkedIn-jagadeesh199-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:burijagadeeshburi@gmail.com"><img src="https://img.shields.io/badge/Email-burijagadeeshburi%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-</div>
+**⭐ Star my repositories if you find them useful!**
 
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/216121986-1a506a75-2381-4676-b98f-cb5363c76f30.png" width="35"> Let's Connect!
-
-<div align="center">
-
-<a href="https://github.com/jagadeesh-1431">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/jagadeesh199/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn" />
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/🚀_Status-Open%20to%20Internship%20Opportunities-brightgreen?style=for-the-badge" />
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=jagadeesh-1431&style=for-the-badge&color=blueviolet" alt="Profile Views" />
-
-</div>
-
----
-
-<div align="center">
-
-### <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="25"> Show some ❤️ by starring some of my repositories!
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
 </div>
